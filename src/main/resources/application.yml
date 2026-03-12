@@ -1,0 +1,10 @@
+logging:
+  level:
+    org.springframework.web: debug
+
+#spring:
+#  mvc:
+#    format:
+#      date: iso
+#      time: iso
+#      date-time: iso
